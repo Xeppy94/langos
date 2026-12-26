@@ -8,7 +8,7 @@ Fejlesztői változat, magyar és részben angol szöveggel.
 
 A [Releases oldalról](../../releases/latest):
 
-- **Windows:** `Langos-Windows.zip`. Csomagold ki az egész mappát, és indítsd el a `Langos.exe` fájlt. Ha a Windows ismeretlen kiadóra figyelmeztet: *További információ*, majd *Futtatás mindenképpen*.
+- **Windows (64 bites, Intel vagy AMD processzor):** `Langos-Windows.zip`. Csomagold ki az egész mappát, és indítsd el a `Langos.exe` fájlt. Ha a Windows ismeretlen kiadóra figyelmeztet: *További információ*, majd *Futtatás mindenképpen*.
 - **Mac (Apple processzor):** `Langos-Mac.zip`. Csomagold ki, és indítsd el a `Langos.app` fájlt. Ha a Mac nem engedi megnyitni: *Rendszerbeállítások*, *Adatvédelem és biztonság*, majd *Megnyitás mindenképp*.
 
 ## Irányítás
