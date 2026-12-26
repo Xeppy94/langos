@@ -13,7 +13,7 @@ A [Releases oldalról](../../releases/latest):
 
 ## Irányítás
 
-WASD: mozgás, E és R: műveletek, B: építés, J: napló, Esc: szünet.
+WASD: mozgás, E és R: műveletek, Tab: táska, Esc: szünet. A teljes billentyűlista a játékban, a szünet menüben van.
 
 ## Felhasznált anyagok
 
